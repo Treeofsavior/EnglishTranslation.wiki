@@ -1,7 +1,7 @@
 # How to send us your translations : 
 
 1. From the main page, click on the files you want to edit. 
-   Files with "_en" are the English translations files that you may edit. 
+   Files with "_en" are the English translations files. 
 ![](https://lh6.googleusercontent.com/qP0miHgJz6lhyRN-xfznS-jITCfgnGosmMJ2s8uBb4g=w1131-h676-no)
 
 2. You will be able to see the contents of the file.
@@ -23,7 +23,7 @@
 
 # Reminder : 
 
-Please go to the Issue menu and check the issue titled "Translation Lines" before you edit the translations in order to prevent multiple translations for a single line. 
+Please go to the Issue menu and check the issue titled "Translation Lines" before you edit the translations. This will prevent multiple translations being made for a single. 
 ![](https://lh4.googleusercontent.com/YGwDvBpboqxwxWIEibS85PHXcV-wnPQvMMLQC17m3wY=w1028-h478-no)
 
 
