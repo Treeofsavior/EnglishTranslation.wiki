@@ -23,7 +23,7 @@
 
 ##Reminder : 
 
-Please go to the Issue menu and check the issue titled "Translation Lines" before you edit the translations. This will prevent multiple translations being made for a single. 
+Please go to the Issue menu and check the issue titled "Translation Lines" and indicate which lines you'd be changing before you actually edit the translations. This will help prevent the issue of many people translating the same lines. 
 ![](https://lh4.googleusercontent.com/YGwDvBpboqxwxWIEibS85PHXcV-wnPQvMMLQC17m3wY=w1028-h478-no)
 
 
