@@ -1,6 +1,6 @@
 # How to send us your translations : 
 
-1. From the main page, click on the files you want to edit. 
+1. *From the main page, click on the files you want to edit.* 
    Files with "_en" are the English translations files while the ones without it are Korean(source) files. 
 ![](https://lh6.googleusercontent.com/a96VAW1yqxZx2eKkyt1uAQaiUtSAMbG9gGzz4-9CRQg=w1054-h696-no)
 
@@ -11,23 +11,23 @@
 3. To edit or add translations, click on the pencil mark from the English translations file(the one with "_en")
 ![](https://lh6.googleusercontent.com/XctRHwmUfb9XF5c8KAJOw-oGhl6e8w2U09ERyXLXCqg=w993-h683-no)
 
-3. After adding your translations, click on 'Propose the change' button below.
+4. After adding your translations, click on 'Propose the change' button below.
 
 Tip: Open both Korean and English files together for your convenience when translating
 ![](https://lh4.googleusercontent.com/D1pm3u-d4Uf6rEBhXv_aeHgoOAMaqlE_jEUv__CCen4=w1430-h698-no)
 
-4. You'll be able to check the details of the edits you've made. 
+5. You'll be able to check the details of the edits you've made. 
    Click on the 'Create pull request' button to create a pull request.
 ![](https://lh3.googleusercontent.com/FEwNpwJYYnw5eLh-azM0fB6PhE78XwNb3LUhvAUS70M=w1007-h729-no)
 
 
-5. Add a brief description of your pull request in the comment box then click 'Create pull request' button to confirm and send your pull request to imcGAMES.
+6. Add a brief description of your pull request in the comment box then click 'Create pull request' button to confirm and send your pull request to imcGAMES.
 ![](https://lh6.googleusercontent.com/dVFIODDLcwRjhGhOwisCUHIEQxLs5TgGiU-17UsAhMo=w994-h630-no)
 
-6. To check if your pull request was sent properly, click on the pull request menu on the left from the main page.
+7. To check if your pull request was sent properly, click on the pull request menu on the left from the main page.
 ![](https://lh4.googleusercontent.com/wkw-7iqy1mtoBPMW_pJjju05oGb9XkHnUzuHuFqN1i4=w968-h494-no)
 
-7. Check that your pull request was sent
+8. Check that your pull request was sent
 ![](https://lh5.googleusercontent.com/0FCMFMat6Bz2TOuPgpruQzUaAofuQtqDswxQN8c015U=w958-h409-no)
 
 ##Reminder : 
