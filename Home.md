@@ -4,6 +4,12 @@
    Files with "_en" are the English translations files while the ones without it are Korean(source) files.**
 ![](https://lh6.googleusercontent.com/a96VAW1yqxZx2eKkyt1uAQaiUtSAMbG9gGzz4-9CRQg=w1054-h696-no)
 
+
+
+
+
+
+
 **2. Click on the files to preview file contents.**
 ![](https://lh5.googleusercontent.com/4QdwCnhHcu81Y1ZCkkaAhZ7LBp8a9h7XAyBof6Tdj4Y=w901-h630-no)
 ![](https://lh6.googleusercontent.com/Wn4EQB6ZIeWqTqkmHF-4Ooe0P2f99O4R4UykAcPaZvw=w899-h606-no)
