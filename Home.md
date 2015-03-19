@@ -21,8 +21,7 @@
 
 
 
-#
-# Reminder : 
+##Reminder : 
 
 Please go to the Issue menu and check the issue titled "Translation Lines" before you edit the translations. This will prevent multiple translations being made for a single. 
 ![](https://lh4.googleusercontent.com/YGwDvBpboqxwxWIEibS85PHXcV-wnPQvMMLQC17m3wY=w1028-h478-no)
