@@ -13,7 +13,7 @@
 
 3. After adding your translations, click on 'Propose the change' button below.
 
-Tip: Open both Korean and English files together for convenience
+Tip: Open both Korean and English files together for your convenience when translating
 ![](https://lh4.googleusercontent.com/D1pm3u-d4Uf6rEBhXv_aeHgoOAMaqlE_jEUv__CCen4=w1430-h698-no)
 
 4. You'll be able to check the details of the edits you've made. 
