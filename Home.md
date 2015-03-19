@@ -12,7 +12,6 @@
 ![](https://lh6.googleusercontent.com/XctRHwmUfb9XF5c8KAJOw-oGhl6e8w2U09ERyXLXCqg=w993-h683-no)
 
 **4. After adding your translations, click on 'Propose the change' button below.**
-
 Tip: Open both Korean and English files together for your convenience when translating
 ![](https://lh4.googleusercontent.com/D1pm3u-d4Uf6rEBhXv_aeHgoOAMaqlE_jEUv__CCen4=w1430-h698-no)
 
