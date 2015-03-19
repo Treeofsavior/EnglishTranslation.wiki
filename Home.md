@@ -2,7 +2,7 @@
 
 1. From the main page, click on the files you want to edit. 
    Files with "_en" are the English translations files. 
-![](https://lh6.googleusercontent.com/qP0miHgJz6lhyRN-xfznS-jITCfgnGosmMJ2s8uBb4g=w1131-h676-no)
+![](https://lh3.googleusercontent.com/wryz12eGzEklPBbgrSv1jlhwwDYH2aO4u6oSjYdFzv0=w1061-h692-no)
 
 2. You will be able to see the contents of the file.
    Click on the pencil mark to edit and add translations.
