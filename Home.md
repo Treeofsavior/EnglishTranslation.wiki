@@ -20,9 +20,10 @@
 ![](https://lh6.googleusercontent.com/TuiHrm1dPQLyCsYYVb7k88GL_kKP2eYJwvCAGD9owLo=w1128-h688-no)
 
 
+
 # Reminder : 
 
-Please check the issue titled "Translation Lines" before you edit the translations to prevent multiple translations for a single line. 
+Please go to the Issue menu and check the issue titled "Translation Lines" before you edit the translations in order to prevent multiple translations for a single line. 
 ![](https://lh4.googleusercontent.com/YGwDvBpboqxwxWIEibS85PHXcV-wnPQvMMLQC17m3wY=w1028-h478-no)
 
 
