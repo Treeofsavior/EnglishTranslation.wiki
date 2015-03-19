@@ -1,6 +1,6 @@
 # How to send us your translations : 
 
-1. *From the main page, click on the files you want to edit.* 
+1. _From the main page, click on the files you want to edit._
    Files with "_en" are the English translations files while the ones without it are Korean(source) files. 
 ![](https://lh6.googleusercontent.com/a96VAW1yqxZx2eKkyt1uAQaiUtSAMbG9gGzz4-9CRQg=w1054-h696-no)
 
