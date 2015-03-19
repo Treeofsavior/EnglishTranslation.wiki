@@ -1,6 +1,7 @@
 # How to send us your translations : 
 
-1. From the main page, click on the files you want to edit 
+1. From the main page, click on the files you want to edit. 
+   Files with "_en" are the English translations files that you may edit. 
 ![](https://lh6.googleusercontent.com/qP0miHgJz6lhyRN-xfznS-jITCfgnGosmMJ2s8uBb4g=w1131-h676-no)
 
 2. You will be able to see the contents of the file.
@@ -17,5 +18,11 @@
 5. You may add a brief description of your changes in the comments box. 
    Then, click on 'Create pull request' button to confirm your pull request. 
 ![](https://lh6.googleusercontent.com/TuiHrm1dPQLyCsYYVb7k88GL_kKP2eYJwvCAGD9owLo=w1128-h688-no)
+
+
+# Reminder : 
+
+Please check the issue titled "Translation Lines" before you edit the translations to prevent multiple translations for a single line. 
+![](https://lh4.googleusercontent.com/YGwDvBpboqxwxWIEibS85PHXcV-wnPQvMMLQC17m3wY=w1028-h478-no)
 
 
