@@ -15,7 +15,7 @@
 
 Tip: Open both Korean and English files together for your convenience when translating
 
-![](https://lh4.googleusercontent.com/D1pm3u-d4Uf6rEBhXv_aeHgoOAMaqlE_jEUv__CCen4=w1430-h698-no)
+![](https://lh4.googleusercontent.com/9aLK7H1Ej6GuSitldBrerIpdjgt50LpC5zft2ihJazg=w811-h905-no)
 
 **5. You'll be able to check the details of the edits you've made. 
    Click on the 'Create pull request' button to create a pull request.**
