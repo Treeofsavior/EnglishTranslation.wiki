@@ -8,7 +8,7 @@
 ![](https://lh5.googleusercontent.com/4QdwCnhHcu81Y1ZCkkaAhZ7LBp8a9h7XAyBof6Tdj4Y=w901-h630-no)
 ![](https://lh6.googleusercontent.com/Wn4EQB6ZIeWqTqkmHF-4Ooe0P2f99O4R4UykAcPaZvw=w899-h606-no)
 
-**3. To edit or add translations, click on the pencil mark from the English translations file(the one with "_en")**
+**3. To edit or add translations, click on the pencil mark from the English translations file (edit only from files with "_en")**
 ![](https://lh6.googleusercontent.com/XctRHwmUfb9XF5c8KAJOw-oGhl6e8w2U09ERyXLXCqg=w993-h683-no)
 
 **4. After adding your translations, click on 'Propose the change' button below.**
