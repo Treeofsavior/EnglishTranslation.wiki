@@ -12,6 +12,7 @@
 ![](https://lh6.googleusercontent.com/XctRHwmUfb9XF5c8KAJOw-oGhl6e8w2U09ERyXLXCqg=w993-h683-no)
 
 3. After adding your translations, click on 'Propose the change' button below.
+
 Tip: Open both Korean and English files together for convenience
 ![](https://lh4.googleusercontent.com/D1pm3u-d4Uf6rEBhXv_aeHgoOAMaqlE_jEUv__CCen4=w1430-h698-no)
 
@@ -24,10 +25,10 @@ Tip: Open both Korean and English files together for convenience
 ![](https://lh6.googleusercontent.com/dVFIODDLcwRjhGhOwisCUHIEQxLs5TgGiU-17UsAhMo=w994-h630-no)
 
 6. To check if your pull request was sent properly, click on the pull request menu on the left from the main page.
-https://lh4.googleusercontent.com/wkw-7iqy1mtoBPMW_pJjju05oGb9XkHnUzuHuFqN1i4=w968-h494-no
+![](https://lh4.googleusercontent.com/wkw-7iqy1mtoBPMW_pJjju05oGb9XkHnUzuHuFqN1i4=w968-h494-no)
 
 7. Check that your pull request was sent
-https://lh5.googleusercontent.com/0FCMFMat6Bz2TOuPgpruQzUaAofuQtqDswxQN8c015U=w958-h409-no
+![](https://lh5.googleusercontent.com/0FCMFMat6Bz2TOuPgpruQzUaAofuQtqDswxQN8c015U=w958-h409-no)
 
 ##Reminder : 
 
