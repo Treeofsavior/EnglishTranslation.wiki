@@ -1,4 +1,4 @@
-#Interested in contributing to TOS translation? 
+##Interested in contributing to TOS translations? 
 
 Here's a quick guide on [How to Contribute](https://github.com/Treeofsavior/EnglishTranslation/wiki/How-to-Contribute).
 
