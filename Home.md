@@ -4,6 +4,8 @@ Here's a quick guide on [How to Contribute](https://github.com/Treeofsavior/Engl
 
 Check the [Reference](https://github.com/Treeofsavior/EnglishTranslation/wiki/Reference) on the terms used in TOS.
 
+We are preparing a forum to discuss the translations but in the meantime, you may use the [Issues](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right.
+
 
 
 ### Reminders : 
