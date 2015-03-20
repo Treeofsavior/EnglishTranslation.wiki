@@ -1,4 +1,17 @@
-# How to send us your translations : 
+#####Contributions
+
+We welcome your contributions in form of pull requests. 
+
+To prevent the situation where many people would translate the same lines, please comment and indicate which lines you'd be contributing to in the "Lines for Translation" issue found in the 'Issues' menu so that others would skip those lines.
+
+##### Don't know Korean but still want to contribute?  
+
+If you don't understand Korean but still want to contribute to translating TOS, you may use machine translators like google or bing translator and edit the translations. It may not give you accurate translations every single time but it usually does work and gives you results that are pretty useful with a bit of a touch up.
+
+**Tip :** When using machine translator 'Korean -> Japanese -> English' will get you much better results than 'Korean -> English'. 
+
+
+## How to send us your translations : 
 
 **1. From the main page, click on the files you want to edit.
    Files with "_en" are the English translations files while the ones without it are Korean(source) files.**
