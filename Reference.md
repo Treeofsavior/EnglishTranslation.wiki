@@ -1305,3 +1305,543 @@ Testing in progress..
 | 	크리오스톤	| 	Cryostone	| 
 | 	파이라늄	| 	Pyranium	| 
 | 	크리오늄	| 	Cryonium	| 
+
+
+##ETC
+
+| 	Korean	| 	English	| 
+| 	--------	| 	--------	| 
+| 	작은 HP포션	| 	Small HP portion	| 
+| 	HP포션	| 	HP potion	| 
+| 	큰 HP포션	| 	Big HP potion	| 
+| 	작은 SP포션	| 	Small SP potion	| 
+| 	SP포션	| 	SP potion	| 
+| 	큰 SP포션	| 	Big SP potion	| 
+| 	스태미나 알약	| 	Stamina pill	| 
+| 	이동속도 증가 포션	| 	Potion increaing movement	| 
+| 	워프 주문서	| 	Warp scroll	| 
+| 	바루날레샤	| 	Varnalesa	| 
+| 	발래리요나스	| 	Valerijonas	| 
+| 	초브랠리스	| 	Ciobrelis	| 
+| 	워시스	| 	Uosis	| 
+| 	아말라스	| 	Amalas	| 
+| 	아비에테	| 	Aviete	| 
+| 	기슬로티스	| 	Gyslotis	| 
+| 	요나졸레	| 	Jonazole	| 
+| 	마이루나스	| 	Mairunas	| 
+| 	라무넬레	| 	Ramunele	| 
+| 	라오도넬리스	| 	Raudonelis	| 
+| 	양파	| 	Onion	| 
+| 	살라위야스	| 	Salavijas	| 
+| 	딜겔레	| 	Dilgele	| 
+| 	매두스	| 	Medus	| 
+| 	누켈라	| 	Nukela	| 
+| 	도토리	| 	Acorn	| 
+| 	송로버섯	| 	Truffle	| 
+| 	꽃빵	| 	Flower Bun	| 
+| 	송이버섯	| 	Pine mushroom	| 
+| 	베조아르	| 	Bezoar	| 
+| 	레드옥스	| 	Red Ox	| 
+| 	건빵	| 	Hardtack	| 
+| 	피렌트 열매	| 	Firent ~	| 
+| 	망고스틴	| 	Mangosteen	| 
+| 	복숭아	| 	Peach	| 
+| 	수르스트뢰밍	| 	Surströmming	| 
+| 	두리안	| 	Durian	| 
+| 	딸기	| 	Strawberry	| 
+| 	지혜의 열매	| 	wisdomberry	| 
+| 	레몬	| 	Lemon	| 
+| 	만드라고라	| 	Mandragora	| 
+| 	LV50 미션 포탈 소환서	| 	LV50 mission portal scroll	| 
+| 	LV80 미션 포탈 소환서	| 	LV80 mission portal scroll	| 
+| 	LV110 미션 포탈 소환서	| 	LV110 mission portal scroll	| 
+| 	성수	| 	Purewater	| 
+| 	홀리 파우더	| 	Holy powder	| 
+| 	마늘	| 	Garlic	| 
+| 	포포리온 고기	| 	Popolion	| 
+| 	클라페다 워프 주문서	| 	Klaipeda warp scroll	| 
+| 	메달 충전 쿠폰	| 	Medal recharge coupon	| 
+| 	해독제	| 	Andidote	| 
+| 	벨하이더 먹이	| 	Velhider food	| 
+| 	호글란 먹이	| 	Hoglan food	| 
+| 	아르마 먹이	| 	Arma food	| 
+| 	광석 콜렉션	| 	Ore collection	| 
+| 	꽃 콜렉션	| 	Flower collection	| 
+| 	뼈 콜렉션	| 	Bone collection	| 
+| 	수정 콜렉션	| 	Crytal collection	| 
+| 	왕릉 콜렉션	| 	Royal tomb collection	| 
+| 	코카트리스 콜렉션	| 	Cockatries collection	| 
+| 	패러뮨 콜렉션	| 	Paramune collection	| 
+| 	테넷 성당 콜렉션	| 	Tenet Chapel collection	| 
+| 	유령 콜렉션	| 	Ghost collection	| 
+| 	모루	| 	Anvil	| 
+| 	가이갈라스 카드	| 	Gaigalas card	| 
+| 	게이징 골렘 카드	| 	Gorgon card	| 
+| 	고르곤 카드	| 	Gorgon card	| 
+| 	골렘 카드	| 	Golem card	| 
+| 	그라이넨더 카드	| 	Grinender card	| 
+| 	글래스몰 카드	| 	Glass_mole card	| 
+| 	긴클라스 카드	| 	Ginklas card	| 
+| 	네더보바인 카드	| 	NetherBovine card	| 
+| 	네크로벤터 카드	| 	Necrovanter card	| 
+| 	데드본 카드	| 	Deadbone card	| 
+| 	데블글로브 카드	| 	Devilglove card	| 
+| 	덴옵틱 카드	| 	Denoptic card	| 
+| 	드라페리운 카드	| 	Rajatoad card	| 
+| 	라바인피드 카드	| 	Ravinepede card	| 
+| 	라자토드 카드	| 	Rajatoad card	| 
+| 	락토르투가 카드	| 	Rocktortuga card	| 
+| 	렉시퍼 카드	| 	Rexipher card	| 
+| 	리버피드 카드	| 	Reaverpede card	| 
+| 	리카우스 카드	| 	Rikaus card	| 
+| 	리타스워트 카드	| 	RytaSwort card	| 
+| 	마스터 지니 카드	| 	Genmagnus card	| 
+| 	마인로더 카드	| 	Mineloader card	| 
+| 	말렛와이번 카드	| 	Malletwyvern card	| 
+| 	매그버크 카드	| 	MagBurk card	| 
+| 	맨티켄 카드	| 	Mushcaria card	| 
+| 	머미가스트 카드	| 	Mummyghast card	| 
+| 	머슈카리아 카드	| 	Mushcaria card	| 
+| 	머지 카드	| 	Merge card	| 
+| 	모스템 카드	| 	Mothstem card	| 
+| 	모아 카드	| 	Moa card	| 
+| 	모야브루카 카드	| 	Moyabruka card	| 
+| 	몰디혼 카드	| 	Moldyhorn card	| 
+| 	몰렉 카드	| 	Molich card	| 
+| 	미노타우로스 카드	| 	Minotaurs card	| 
+| 	미르티스 카드	| 	Mirtis card	| 
+| 	베브라스피온 카드	| 	Bebraspion card	| 
+| 	베아카라스 카드	| 	Bearkaras card	| 
+| 	벨로차드 카드	| 	Velorchard card	| 
+| 	부베 투사 카드	| 	Vubbe~ card	| 
+| 	붉은 부베 투사 카드	| 	Red vubbe ~ card	| 
+| 	브람블 카드	| 	Bramble card	| 
+| 	비테레지나 카드	| 	BiteRegina card	| 
+| 	사이클롭스 카드	| 	Cyclops card	| 
+| 	살티스터 카드	| 	Saltistter card	| 
+| 	샐러맨더 카드	| 	Salamander card	| 
+| 	섀도게일러 카드	| 	ShadowGaoler card	| 
+| 	석화고래 카드	| 	Stone whale card	| 
+| 	쉬나임 카드	| 	Shnayim card	| 
+| 	스콜피오 카드	| 	Scorpio card	| 
+| 	스펙터 군주 카드	| 	Specter card	| 
+| 	쓰론위버 카드	| 	Throneweaver card	| 
+| 	아이언바움 카드	| 	Ironbaum card	| 
+| 	아콘 카드	| 	Archon card	| 
+| 	언낙커 카드	| 	Unknocker card	| 
+| 	에하트 카드	| 	Achat card	| 
+| 	엘라가노스 카드	| 	Ellaganos card	| 
+| 	예쿱 카드	| 	Yekub card	| 
+| 	요나졸렘 카드	| 	Yonazolem card	| 
+| 	우드스피릿 카드	| 	Woodspirit card	| 
+| 	웨어울프 카드	| 	Werewolf card	| 
+| 	유니콘 카드	| 	Unicorn card	| 
+| 	일티스워트 카드	| 	Lltiswort card	| 
+| 	자이언트 레드 우드 카드	| 	GiantredWood card	| 
+| 	채퍼리션 카드	| 	Chapparition card	| 
+| 	체이퍼 카드	| 	Chafer card	| 
+| 	카너버 카드	| 	Carnivore card	| 
+| 	캐러페이스 카드	| 	Carapace card	| 
+| 	캑터스벨 카드	| 	Cactusvel card	| 
+| 	케파치프틴 카드	| 	kepachieftain card	| 
+| 	콜리멘시아 카드	| 	Colimencia card	| 
+| 	클라이멘 카드	| 	Clymen card	| 
+| 	투투 카드	| 	Tutu card	| 
+| 	툼로드 카드	| 	TombLord card	| 
+| 	포아타 카드	| 	Poata card	| 
+| 	세콰이아 카드	| 	Sequoia card	| 
+| 	하르피아 카드	| 	Harpeia card	| 
+| 	허니핀 카드	| 	Honeypin card	| 
+| 	헬가세르클 카드	| 	Helgacercle card	| 
+| 	현혹의 스펙터 카드	| 	Specter card of dazzle	| 
+| 	라자펄 카드	| 	Rajapearl card	| 
+| 	머쉬워트 카드	| 	Mushwort card	| 
+| 	코럽티드 카드	| 	Corrupted card	| 
+| 	레푸스 카드	| 	lepus card	| 
+| 	스파르나스 카드	| 	Sparnas card	| 
+| 	스파나스맨 카드	| 	Sparnasman card	| 
+| 	확성기	| 	Lound speaker	| 
+| 	부베 마석	| 	Vubbe holystone	| 
+| 	하나밍 꽃잎	| 	Hanaming petal	| 
+| 	LV2 보물상자 열쇠	| 	LV2 treasure box key	| 
+| 	LV3 보물상자 열쇠	| 	LV3 treasure box key	| 
+| 	LV4 보물상자 열쇠	| 	LV4 treasure box key	| 
+| 	LV5 보물상자 열쇠	| 	LV5 treasure box key	| 
+| 	케파 줄기	| 	Kepa stem	| 
+| 	잎방개의 껍질	| 	Skin of leaf bug	| 
+| 	치넨시 잎	| 	Chinency leaf	| 
+| 	인프로락터의 껍질	| 	Skin of InfroRocktor	| 
+| 	츄파카브라 이빨	| 	Chupacabra tooth	| 
+| 	위버 더듬이	| 	Weaver feelers	| 
+| 	포쿠부 가죽	| 	Pokubu skin	| 
+| 	유코푸스 잎	| 	Jukopus leaf	| 
+| 	붉은 케파의 결정	| 	Crystal of Red_kepa	| 
+| 	부베족의 증표	| 	Sign of vubbe	| 
+| 	스톤오르카의 핵	| 	Hack of Stoneorca	| 
+| 	수정거미 더듬이	| 	Feelers of Crystal spider	| 
+| 	에큐바이트 더듬이	| 	Feelers of Yekubite	| 
+| 	판토족의 뿔	| 	Hone of Panto	| 
+| 	지그너츠 줄기	| 	Zignuts stem	| 
+| 	나비 날개	| 	Butterfly wing	| 
+| 	피렌트 꽃	| 	Firent flower	| 
+| 	이노움의 핵	| 	Core of Egnome	| 
+| 	요노움의 핵	| 	Core Yognome	| 
+| 	타누 줄기	| 	Tanu stem	| 
+| 	비토우 더듬이	| 	Beetow feelers	| 
+| 	마이즈의 포자 주머니	| 	Spore pocket of Maize	| 
+| 	얼타눈 깃털	| 	Ultanun feather	| 
+| 	카르카슈 버섯	| 	Carcashu mushroom	| 
+| 	우펜트의 껍질	| 	SKin of Upent	| 
+| 	멘티우드의 날개	| 	Mentiwood	| 
+| 	록소돈 고기	| 	loxodon meet	| 
+| 	던볼의 가시	| 	Thorn of thornball	| 
+| 	오페러의 껍질	| 	Thorn of operor	| 
+| 	누덕고치의 껍질	| 	Skin of Bagworm	| 
+| 	트리펠리의 결정	| 	Crystal of truffle	| 
+| 	메슘의 줄기	| 	Stem of Matsum	| 
+| 	메로그의 심장	| 	Heart of merog	| 
+| 	체이퍼러의 날개	| 	Wing of Chafperor	| 
+| 	양초	| 	Candle	| 
+| 	톤투스의 가시	| 	Thron of Tontus	| 
+| 	피노 잎	| 	Pino leaf	| 
+| 	제페토의 줄기	| 	Stem of Geppetto	| 
+| 	지누테의 껍질	| 	Skin of Zinute	| 
+| 	사막 츄파카브라 고기	| 	Desert chupacabra Meat	| 
+| 	웬디고 이빨	| 	Wendigo tooth	| 
+| 	사우가의 핵	| 	Core of Sauga	| 
+| 	라우지누테의 껍질	| 	Skin of Lauzinute	| 
+| 	호그마 이빨	| 	Hogma tooth	| 
+| 	바브 더듬이	| 	Varv feelers	| 
+| 	지누테카스의 핵	| 	Core of zinutekas	| 
+| 	베스퍼의 무게추	| 	Weitght clapper of Vesper	| 
+| 	비카라스의 핵	| 	Core of Vikaras	| 
+| 	쉬타임의 핵	| 	Core of shtayim	| 
+| 	휠렌의 핵	| 	Core of wheelen	| 
+| 	러스라트의 핵	| 	Core of rusrat	| 
+| 	마우로스의 핵	| 	Core of mauros	| 
+| 	밀납	| 	Batik	| 
+| 	몽당 나무 잎	| 	Short Tree leaf	| 
+| 	긴팔 나무의 결정	| 	Crystal of long arm tree	| 
+| 	인프로버크의 껍질	| 	Skin of InfroBurk	| 
+| 	졸렘의 핵	| 	Core of Zolem	| 
+| 	묘지 골렘의 핵	| 	Core of cemetery Golem	| 
+| 	할로우벤터의 사념체	| 	Innocent evil of Hallowventer	| 
+| 	빅 코카트리스의 심장	| 	Heart of Big_Cockatries	| 
+| 	드레이크 고기	| 	Drake meat	| 
+| 	피라콘 잎	| 	Phyracon leaf	| 
+| 	주술 인형의 핵	| 	Core of shaman doll	| 
+| 	슬라임 조각	| 	Slime piece	| 
+| 	아르마의 뿔	| 	Thron of Arma	| 
+| 	초록 드레이크 이빨	| 	Green Drake Tooth	| 
+| 	플라스크 조각	| 	Flask piece	| 
+| 	붉은 갈고리	| 	Red hook	| 
+| 	검은 주술인형의 핵	| 	Core of Black shaman doll	| 
+| 	디머의 구슬	| 	Marble of dimmer	| 
+| 	검은 드레이크의 심장	| 	Heart of black drake	| 
+| 	락터의 껍질	| 	Skin of Rocktor	| 
+| 	베누켈로스의 핵	| 	Core of Venucelos	| 
+| 	에하드의 핵	| 	Core of Echad	| 
+| 	타마의 핵	| 	Core of Tama	| 
+| 	리자드맨 이빨	| 	Lizardman tooth	| 
+| 	갈고리	| 	Hook	| 
+| 	날개 개구리의 핵	| 	Wing flog	| 
+| 	코카트리스의 뼈	| 	Bone of Cockatries	| 
+| 	드레이크의 뿔	| 	Hron of Drake	| 
+| 	그롤의 뿔	| 	Horn of groll	| 
+| 	푸른 프라가라스의 줄기	| 	Stem of Blue fragaras	| 
+| 	베카라베의 껍질	| 	Vekarabe	| 
+| 	부우크의 핵	| 	Core of Boowook	| 
+| 	부베 활대	| 	Vubbe cross stick	| 
+| 	부베 곡괭이	| 	Vubbe pickax	| 
+| 	부베 두건	| 	Vubbe hood	| 
+| 	단델의 날개	| 	Wind of Dandel	| 
+| 	판토 눈썹	| 	Panto eyebrow	| 
+| 	판토 창대	| 	Panto spear shaft	| 
+| 	티피오의 꽃술	| 	Stamen Tipio	| 
+| 	도요르 잎다발	| 	Doyor Leaf bunch	| 
+| 	호그마 궁수 허리띠	| 	Hogma Archer belt	| 
+| 	판토 창날	| 	Panto spear shape	| 
+| 	유황	| 	Sulfur	| 
+| 	신나바르	| 	Cinnabar	| 
+| 	박쥐의 날개	| 	Wing of bat	| 
+| 	유리조각	| 	Glass slice	| 
+| 	떡갈나무	| 	Oka tree	| 
+| 	물푸레나무	| 	Ash tree	| 
+| 	소나무	| 	Pine tree	| 
+| 	삼나무	| 	Cedar tree	| 
+| 	떡갈나무 목재	| 	Oka lumber	| 
+| 	물푸레나무 목재	| 	Ash lumber	| 
+| 	소나무 목재	| 	Pine lumber	| 
+| 	삼나무 목재	| 	Cedar lumber	| 
+| 	콜리플라워의 줄기	| 	Stem of cauliflower	| 
+| 	사우가의 개조된 핵	| 	Altered Core of Sauga	| 
+| 	단델의 결정	| 	Crystal of dandel	| 
+| 	누덕고치의 독액	| 	Posion of Bagworm	| 
+| 	브로드헤드 애로우	| 	Broadhead arrow	| 
+| 	보드킨포인트 애로우	| 	Bodkinpoint arrow	| 
+| 	헤일매리 애로우	| 	Hail mary arrow	| 
+| 	웬디고 송곳니	| 	Wendigo canine	| 
+| 	금괴	| 	Glod Bar	| 
+| 	수은	| 	Sliver	| 
+| 	케파의 껍질	| 	Kepa Skin	| 
+| 	케파의 결정	| 	Kepa crystal	| 
+| 	잎방개의 더듬이	| 	Feelers of leaf bug	| 
+| 	빛나는 껍질	| 	Shiny skin	| 
+| 	하나밍 아로마	| 	Hanaming Aroma	| 
+| 	하나밍의 결정	| 	Crystal of Hanaming	| 
+| 	치넨시 뿌리	| 	Chinency root	| 
+| 	인프로락터의 뼈	| 	Bone of InfroRocktor	| 
+| 	탈트	| 	Talt	| 
+| 	츄파카브라 가죽	| 	Chupacabra skin	| 
+| 	츄파카브라 눈알	| 	Chupacabra eyeball	| 
+| 	포포리온의 뼈	| 	Bone of Popolion	| 
+| 	포포리온 꽃잎	| 	Popolion leaf	| 
+| 	위버의 껍질	| 	Skin of weaver	| 
+| 	위버 독액	| 	Weaver venom	| 
+| 	포쿠부 고기	| 	Pokubu meat	| 
+| 	포쿠부의 뿔	| 	Horrn of pokubu	| 
+| 	변색된 잎	| 	Discolored leaf	| 
+| 	유코푸스 밧줄	| 	Jukopus rope	| 
+| 	붉은 케파의 줄기	| 	Stem of Red_kepa	| 
+| 	붉은 케파의 결정	| 	Crystal of Red_kepa	| 
+| 	부베 창끝	| 	Vubbe Spear head	| 
+| 	부베의 피	| 	Blood of vubbe	| 
+| 	라플라워 뿌리	| 	Raflower root	| 
+| 	라플라워의 결정	| 	Crystal of Raflower	| 
+| 	스톤오르카 조각	| 	StoneOrca piece	| 
+| 	박쥐 이빨	| 	Bat tooth	| 
+| 	쉬레디드의 천조각	| 	Piece of cloth of Shredded	| 
+| 	쉬레디드의 사념체	| 	Innocent evil of Shredded	| 
+| 	에큐바이트 이빨	| 	Yekubite tooth	| 
+| 	에큐바이트 수정	| 	Yekubite crystal	| 
+| 	수정거미 껍질	| 	Skin of crystal spider	| 
+| 	수정거미 수정	| 	Crystal of crystal spider	| 
+| 	부베 투사의 피	| 	Blood of vubbe fighter	| 
+| 	지그너츠 열매	| 	Zignuts fruit	| 
+| 	지그너츠 씨앗	| 	Zignuts seed	| 
+| 	판토 잎 모양 장식	| 	Panto leaf decoration	| 
+| 	허밍버드의 날개	| 	Wing of Humming bird	| 
+| 	허밍버드 더듬이	| 	Humming bird feelers	| 
+| 	허밍버드 날개 가루	| 	Humming bird wing power	| 
+| 	리플라이 날개	| 	Leafly wing	| 
+| 	리플라이 더듬이	| 	Leafly feelers	| 
+| 	리플라이 알	| 	Leafly eggs	| 
+| 	씨드미아 씨앗	| 	Seedmia seed	| 
+| 	씨드미아 꽃가루	| 	Seedmia poleen	| 
+| 	피렌트 껍질	| 	Firent skin	| 
+| 	부러진 판토 소드	| 	Broken panto sword	| 
+| 	판토 발굽	| 	Panto hoof	| 
+| 	판토 주술사 지팡이 장식	| 	Panto shaman wand decoration	| 
+| 	말라두의 고기	| 	Meat of Mallardu	| 
+| 	말라두 깃털	| 	Mallardu feather	| 
+| 	말라두의 부리	| 	Beak of Mallardu	| 
+| 	우담바라	| 	Udumbara	| 
+| 	요노움의 핵	| 	Core of Yognome	| 
+| 	요노움의 파편	| 	Fragment of Yognome	| 
+| 	이노움의 핵	| 	Core of Egnome	| 
+| 	이노움의 파편	| 	Fragment of Egnome	| 
+| 	로델린의 날개	| 	Wing of Rodelin	| 
+| 	로델린의 옷조각	| 	Cloth piece of Rodelin	| 
+| 	폰드의 머리카락	| 	Hair of Halirpawnd	| 
+| 	폰드 활대	| 	Pawnd cross stick	| 
+| 	폰델의 머리카락	| 	Hair of Pawndel	| 
+| 	폰델 샤프트	| 	Pawndel's shaft	| 
+| 	갈록 가죽	| 	Galok leather	| 
+| 	갈록의 클로	| 	Clawof Galok	| 
+| 	글리자돈의 뼈	| 	Bone of Glizardon	| 
+| 	글리자돈의 심장	| 	Heart of Glizardon	| 
+| 	글리자돈의 꼬리	| 	Tail of Glizardon	| 
+| 	퓨어 크리스탈	| 	Pure crystal	| 
+| 	장작	| 	Firewood	| 
+| 	라파스 수지	| 	Lapas resin	| 
+| 	주다스 결정	| 	Judas crystal	| 
+| 	시드 오일	| 	Seed oil	| 
+| 	마이즈 포자 주머니	| 	Maize spore pocket	| 
+| 	마이즈 잎	| 	Maize leaf	| 
+| 	마이즈 눈알	| 	Maize eyeball	| 
+| 	낚시대	| 	Fishing rod	| 
+| 	피셔맨의 핵	| 	Core of fisherman	| 
+| 	식칼	| 	Kitchen knife	| 
+| 	거대한 갈고리	| 	Great Hook	| 
+| 	밴시의 사념체	| 	Innocent evil of banshee	| 
+| 	플루플루 애로우	| 	Fluflu arrow	| 
+| 	쉬타임의 붉은 눈	| 	Red eye of shtayim	| 
+| 	에하드의 푸른 눈	| 	Blue eye of Echad	| 
+| 	그루머 잎	| 	Grummer leaf	| 
+| 	끈적끈적한 액	| 	Sticky liquid	| 
+| 	라텍스	| 	Latex	| 
+| 	지방	| 	Fat	| 
+| 	포쿠본 고기	| 	Pokuborn meat	| 
+| 	룩소돈 고기	| 	Loxodon meat	| 
+| 	안스르	| 	Ansr	| 
+| 	베오놀	| 	Veonol	| 
+| 	다에르	| 	Daer	| 
+| 	페놀	| 	Penol	| 
+| 	아라흐	| 	Arah	| 
+| 	크루마보 잎	| 	Bushspider leaf	| 
+| 	거대한 정강이뼈	| 	Great shinbone	| 
+| 	검은 데스모두스 이빨	| 	Black desmodus tooth	| 
+| 	검은 빅 그리바 갓	| 	Black big gribaru gat	| 
+| 	계란	| 	Eggs	| 
+| 	공기 주머니	| 	Oxygen pocket	| 
+| 	그롤 이빨	| 	Groll tooth	| 
+| 	그리바 갓	| 	Griba gat	| 
+| 	그리바루 갓	| 	Gribaru gat	| 
+| 	나무 말뚝	| 	Tree stake	| 
+| 	녹슨 고철	| 	Rust scrap metal	| 
+| 	다크슬라임 파편	| 	Dark slime fragment	| 
+| 	더키의 부리	| 	Beak of duckey	| 
+| 	데스모두스 이빨	| 	Desmodus tooth	| 
+| 	덴덴 꽃잎	| 	Denden petal	| 
+| 	도요르 발톱	| 	Doyor claw	| 
+| 	드레이크의 피막	| 	Film of Drake	| 
+| 	드레이프 독침	| 	Drape posioned needle	| 
+| 	라프세이브 잎	| 	Lapasape leaf	| 
+| 	라플레시아 독액	| 	Rafflesia posioned liquid	| 
+| 	램베어 뼈	| 	Rambear bone	| 
+| 	러바인러바 산성 수액	| 	RavineLerva acdic sap	| 
+| 	러블렘 파편	| 	Rubblem fragment	| 
+| 	러블렘의 핵	| 	Core of rubblem	| 
+| 	레무르의 꼬리	| 	Tail of Lemur	| 
+| 	레무리아의 꼬리	| 	Tail of Lemuria	| 
+| 	레푸스버니 털	| 	Repusbunny Hair	| 
+| 	록소돈 상아	| 	Loxodon ivory	| 
+| 	록소돈의 등뼈	| 	Backbone of loxodon	| 
+| 	루바보스 가죽	| 	Rubabos leather	| 
+| 	리자드맨 발톱	| 	Lizardman claw	| 
+| 	리자드맨 송곳니	| 	Lizardman canine	| 
+| 	리프넛의 날개	| 	Wing of Leafnut	| 
+| 	망령의 두건	| 	Hood of specter	| 
+| 	메다키아 금속장식	| 	Medakia metal decoration	| 
+| 	메다키아의 뿔	| 	Horn of medakia	| 
+| 	멘티우드의 껍질	| 	Skin of Mentiwood	| 
+| 	멜리치 앞다리	| 	Meleech foreleg	| 
+| 	모글란 고기	| 	Moglan meat	| 
+| 	모야부의 뼈	| 	Bone of Moyabu	| 
+| 	미니번 가죽	| 	Minivern skin	| 
+| 	바본 깃털	| 	Bavon feather	| 
+| 	바브의 껍질	| 	Skin of varv	| 
+| 	바퀴	| 	Wheel	| 
+| 	밴시의 두건	| 	Hood of banshee	| 
+| 	벨리글러 깃털	| 	Velwriggler feather	| 
+| 	보라색 잎	| 	Purple leaf	| 
+| 	붉은 부베족 증표	| 	Red Vubbe token	| 
+| 	비테로스 잎	| 	Beeteros leaf	| 
+| 	빅 그리바 갓	| 	Big griba gat	| 
+| 	빅 코카트리스의 부리	| 	Big_Cockatries beak	| 
+| 	사막 츄파카브라 가죽	| 	Desert chupacabra skin	| 
+| 	사우가의 동력기관	| 	Power engine of sauga	| 
+| 	사이어 잎	| 	Cire leaf	| 
+| 	사크몰리 줄기	| 	Sakmoli stem	| 
+| 	샤드스태튜 발톱	| 	Shardstatue claw	| 
+| 	송진	| 	Resin	| 
+| 	쉬타임 파편	| 	Shtayim fragment	| 
+| 	스타울리트 심장	| 	Heart of Stoulet	| 
+| 	시체의 손	| 	Hand of dead body	| 
+| 	아모리 판금	| 	Armory plate	| 
+| 	암몬 등뼈	| 	Ammon backbone	| 
+| 	야광 포자	| 	Glow spore	| 
+| 	얼타눈의 뼈	| 	Bone of Ultanun	| 
+| 	엘로구아 꽃잎	| 	Ellogua petal	| 
+| 	엘로마고 잎	| 	Ellomago leaf	| 
+| 	엘룸 방울	| 	Ellom bell	| 
+| 	엘룸의 결정	| 	Crystal of ellom	| 
+| 	인프로홀더의 뼈	| 	Bone of Infroholder	| 
+| 	임프 지팡이 장식	| 	Nymph wand decoration	| 
+| 	제페토 잎	| 	Geppetto leaf	| 
+| 	족쇄	| 	Shackle	| 
+| 	주술인형의 솜	| 	Cotton of shaman doll	| 
+| 	초록 엘룸 방울	| 	Green ellom bell	| 
+| 	츄파루카 고기	| 	Chupaluka meat	| 
+| 	카라스 파편	| 	Karas fragment	| 
+| 	카로 잎사귀	| 	Caro leaf	| 
+| 	케파레이더 이빨	| 	Kepa raider tooth	| 
+| 	코릴러스의 뿔	| 	Horn of Corylus	| 
+| 	코카트리스 가죽	| 	Cockatries leather	| 
+| 	코카트리스 깃털	| 	Cockatries feather	| 
+| 	콜리맨 꽃	| 	Colimen flolwer	| 
+| 	콜리타일 더듬이	| 	Colitile feeler	| 
+| 	크로뉴트 가죽	| 	Cronewt leather	| 
+| 	크로마독 뼈	| 	Chromadog bone	| 
+| 	타누의 꽃	| 	Flower of Tanu	| 
+| 	타마의 껍질	| 	Skin of Tama	| 
+| 	톤투리아의 가시	| 	Thron of Tontulia	| 
+| 	투켄의 껍질	| 	Skin of Tucen	| 
+| 	티켄의 뼈	| 	Bone of Ticen	| 
+| 	파이프	| 	Pipe	| 
+| 	포쿠본 가죽	| 	Pokuborn leather	| 
+| 	포쿠본 등뼈	| 	Pokuborn backbone	| 
+| 	푸른 부베 투사 증표	| 	Bleu vubbe fighter token	| 
+| 	플리보 줄기	| 	Filibo stem	| 
+| 	피노의 줄기	| 	Pino stem	| 
+| 	하밍 잎	| 	Haming leaf	| 
+| 	하이 부베 활대	| 	High vubbe cross stick	| 
+| 	하이 부베족의 증표	| 	Token of High vubbe	| 
+| 	할로우벤터의 손뼈	| 	Hand Bones of Hallowventer	| 
+| 	호그마 전투 대장 송곳니	| 	Hogma battle boss canine	| 
+| 	회색 유코푸스 잎	| 	Gray Jukopus leaf	| 
+| 	플른렘 파편	| 	Fallenlem fragment	| 
+| 	은괴	| 	Sliver bar	| 
+| 	블랙 마켓 인장	| 	Balck market seal	| 
+| 	하얀 점액	| 	White mucus	| 
+| 	플로르	| 	Florr	| 
+| 	거친 뼛가루	| 	Rough bone waste	| 
+| 	힘줄	| 	Sinew	| 
+| 	경화제	| 	Hardener	| 
+| 	질긴 힘줄	| 	Tough sinew	| 
+| 	레지네이트	| 	Lesinate	| 
+| 	마력 저장기	| 	Spell reservoir	| 
+| 	돌 탄환	| 	Stone bullet	| 
+| 	비싸보이는 보석	| 	Lush jewel	| 
+| 	마법 공학 엔진	| 	Spell engineering engine	| 
+| 	고통받는 영혼	| 	Suffer soul	| 
+| 	비테레지나의 가시	| 	Thron of BiteRegina	| 
+| 	켈베로스 송곳니	| 	Kerberos canine	| 
+| 	채퍼리션의 사념체	| 	Innocent evil of Chapparition	| 
+| 	시엘라	| 	Siela	| 
+| 	베조 부츠 가죽	| 	Vejo boots leather	| 
+| 	베조 부츠끈	| 	Vejo boots String	| 
+| 	사피에 체인	| 	Saphie chain	| 
+| 	사피에 스톤	| 	Saphie stone	| 
+| 	브람블의 뿔	| 	Thron of bramble	| 
+| 	요나졸렘 파편	| 	Yonazolem fragment	| 
+| 	덴옵틱의 눈	| 	Eye of Denoptic	| 
+| 	스콜피오 갈고리	| 	Scorpio hook	| 
+| 	젬 연마제	| 	Gem abrasive	| 
+| 	툼로드 체인	| 	TombLord chain	| 
+| 	베아카라스 파편	| 	Bearkaras fragment	| 
+| 	렉시퍼의 사념체	| 	Innocent evil of Rexipher	| 
+| 	낡은 유품	| 	Old Article	| 
+| 	숫돌	| 	Charcoal stone	| 
+| 	구리 광석	| 	Copper ore	| 
+| 	철 광석	| 	Iron ore	| 
+| 	강철 광석	| 	Steel ore	| 
+| 	티타늄 광석	| 	Titanium ore	| 
+| 	미스릴 광석	| 	Mithril ore	| 
+| 	오리할콘 광석	| 	Orihalcon ore	| 
+| 	이실딘 광석	| 	Ithildin ore	| 
+| 	주석	| 	Annotation	| 
+| 	호박	| 	Amber	| 
+| 	도마뱀 호박	| 	Lizard amber	| 
+| 	토파즈	| 	Topaz	| 
+| 	오팔	| 	Opal	| 
+| 	가넷	| 	Garnet	| 
+| 	옵시디안	| 	Obsidian	| 
+| 	페리도트	| 	Peridot	| 
+| 	지르콘	| 	Zircon	| 
+| 	파이라이트	| 	Pyrite	| 
+| 	혈석	| 	Blood stone	| 
+| 	크리오라이트	| 	Cryorite	| 
+| 	파이로스톤	| 	Pyrostone	| 
+| 	크리오스톤	| 	Cryostone	| 
+| 	파이라늄	| 	Pyranium	| 
+| 	크리오늄	| 	Cryonium	| 
+| 	다이아몬드	| 	Diamond	| 
+| 	사파이어	| 	Sapphire	| 
+| 	스트링 어뮬렛	| 	String amulet	| 
+| 	스컬 어뮬렛	| 	Skull amulet	| 
+| 	본 어뮬렛	| 	Bone amulet	| 
+| 	크레이브 어뮬렛	| 	Crave amulet	| 
+| 	실버	| 	Silver	| 
+| 	골드	| 	Gold	| 
+
