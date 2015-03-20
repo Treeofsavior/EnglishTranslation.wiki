@@ -717,3 +717,599 @@ Testing in progress..
 | 	파드너	| 	Pardoner	| 
 | 	팔라딘	| 	Paladin	| 
 
+
+##Items
+
+| 	Korean	| 	English	| 
+| 	--------	| 	--------	| 
+| 	조악한 글라디우스	| 	Crude gladius	| 
+| 	병사의 글라디우스	| 	Soldier's gladius	| 
+| 	글라디우스	| 	Gladius	| 
+| 	로우 폴쳔	| 	Low falchion	| 
+| 	로우 카스카라	| 	Low kaskara	| 
+| 	친퀘데아	| 	Cinquedea	| 
+| 	사브르	| 	Sabre	| 
+| 	샴시르	| 	Shamshir	| 
+| 	시미터	| 	Scimitar	| 
+| 	크리스	| 	Kris	| 
+| 	스니커스니	| 	Snickersnee	| 
+| 	모플라	| 	Moplah	| 
+| 	스파타	| 	Spatha	| 
+| 	판토 소드	| 	Panto sword	| 
+| 	스틸 폴쳔	| 	Steel falchion	| 
+| 	실버 폴쳔	| 	Silver falchion	| 
+| 	골든 폴쳔	| 	Golden falchion	| 
+| 	만드라픽	| 	Mandrapick	| 
+| 	플로나스 사브르	| 	Flonas sabre	| 
+| 	위저드 블레이드	| 	Wizard blade	| 
+| 	케미니스 소드	| 	Cheminis sword	| 
+| 	아우스타스	| 	Austas	| 
+| 	미스카스 사브르	| 	Miskas sabre	| 
+| 	임페르니 소드	| 	Imperni sword	| 
+| 	그리타스	| 	Gritas	| 
+| 	트리니티 소드	| 	Trinity sword	| 
+| 	듀란달	| 	Durandal	| 
+| 	벨니웁	| 	Velniup	| 
+| 	포르티스	| 	Fortees	| 
+| 	채퍼리션 커터	| 	Chapparition cutter	| 
+| 	벤드라스 소드	| 	Bendras sword	| 
+| 	일리지아	| 	Illizia	| 
+| 	하이 폴쳔	| 	High falchion	| 
+| 	헤비 글라디우스	| 	Heavy gladius	| 
+| 	폴쳔	| 	Falchion	| 
+| 	헤비 폴쳔	| 	Heavy falchion	| 
+| 	카스카라	| 	Kaskara	| 
+| 	헤비 친퀘데아	| 	Heavy cinquedea	| 
+| 	헤비 사브르	| 	Heavy sabre	| 
+| 	헤비 샴시르	| 	Heavy shamshir	| 
+| 	데스위버 커터	| 	Deathweaver cutter	| 
+| 	채퍼리션 소드	| 	Chapparition sword	| 
+| 	라이트 사브르	| 	Light sabre	| 
+| 	로우 스니커스니	| 	Low snickersnee	| 
+| 	스미스 소드	| 	Smith sword	| 
+| 	클라비스 소드	| 	Klavis sword	| 
+| 	로우 바스타드 소드	| 	Low bastard sword	| 
+| 	플랑베르쥬	| 	Flamberge	| 
+| 	노다치	| 	Nodachi	| 
+| 	클레이모어	| 	Claymore	| 
+| 	콜로서스	| 	Colossus	| 
+| 	칼리번	| 	Caliburn	| 
+| 	콰다라	| 	Guaddara	| 
+| 	일룬	| 	Ilwoon	| 
+| 	템서스 플랑베르쥬	| 	Temsus flamberge	| 
+| 	포텐티아	| 	Potentia	| 
+| 	디델 콜로서스	| 	Didel colossus	| 
+| 	콜렉투르	| 	Collectur	| 
+| 	호그마 그레이트 소드	| 	Hogma great sword	| 
+| 	케미니스 바스타드 소드	| 	Cheminis bastard sword	| 
+| 	프리마루체	| 	Primaluce	| 
+| 	킨드잘	| 	Kindzal	| 
+| 	임페르니 투 핸드 소드	| 	Imperni two handed sword	| 
+| 	프리에블란다	| 	Prieblanda	| 
+| 	라피스 카츠발게르	| 	Lapis katzbalger	| 
+| 	플라미니	| 	Flamini	| 
+| 	위저드 슬레이어	| 	Wizard slayer	| 
+| 	나크티스	| 	Naktis	| 
+| 	루시두스	| 	Lucidus	| 
+| 	헬 엔드 헤븐	| 	Hell and heaven	| 
+| 	눌리스	| 	Nullis	| 
+| 	그래비티	| 	Gravity	| 
+| 	연습용 바스타드 소드	| 	Training bastard sword	| 
+| 	바스타드 소드	| 	Bastard sword	| 
+| 	헤비 플랑베르쥬	| 	Heavy flamberge	| 
+| 	헤비 노다치	| 	Heavy nodachi	| 
+| 	헤비 클레이모어	| 	Heavy claymore	| 
+| 	데스위버 투스	| 	Deathweaver tooth	| 
+| 	채퍼리션 투 핸드 소드	| 	Chapparition two handed sword	| 
+| 	라이트 노다치	| 	Light nodachi	| 
+| 	로우 콰다라	| 	Low quaddara	| 
+| 	스미스 투 핸드 소드	| 	Smith two handed sword	| 
+| 	클라비스 투 핸드 소드	| 	Klavis two handed sword	| 
+| 	조악한 숏 로드	| 	Crude short rod	| 
+| 	병사의 숏 로드	| 	Soldier's short rod	| 
+| 	숏 로드	| 	Short rod	| 
+| 	로우 롱 로드	| 	Low long rod	| 
+| 	로우 케인 로버	| 	Low cane lowver	| 
+| 	케인	| 	Cane	| 
+| 	크룩	| 	Crook	| 
+| 	퓨터 로드	| 	Puter rod	| 
+| 	아울 로드	| 	Owl rod	| 
+| 	룬 로드	| 	Rune rod	| 
+| 	크리스탈 로드	| 	Crystal rod	| 
+| 	배틀 로드	| 	Battle rod	| 
+| 	판토 로드	| 	Panto rod	| 
+| 	아이스 로드	| 	Ice rod	| 
+| 	파이어 로드	| 	Fire rod	| 
+| 	바시아 로드	| 	Basia rod	| 
+| 	매직 로드	| 	Magic rod	| 
+| 	그리나스 로드	| 	Grinas rod	| 
+| 	케미니스 로드	| 	Cheminis rod	| 
+| 	아크 로드	| 	Arch rod	| 
+| 	임페르니 로드	| 	Imperni rod	| 
+| 	테메레	| 	Temere	| 
+| 	이그니션	| 	Ignition	| 
+| 	세크레툼	| 	Secretum	| 
+| 	자이마	| 	Zaima	| 
+| 	에포스	| 	Epos	| 
+| 	하이 롱 로드	| 	High long rod	| 
+| 	헤비 숏 로드	| 	Heavy short rod	| 
+| 	롱 로드	| 	Iong rod	| 
+| 	헤비 롱 로드	| 	Heavy long rod	| 
+| 	케인 로버	| 	Low cane lowver	| 
+| 	헤비 케인	| 	Heavy cane	| 
+| 	헤비 크룩	| 	Heavy crook	| 
+| 	헤비 퓨터 로드	| 	Heavy puter rod	| 
+| 	데스위버 로드	| 	Deathweaver rod	| 
+| 	채퍼리션 로드	| 	Chapparition rod	| 
+| 	라이트 크룩	| 	Light crook	| 
+| 	로우 크리스탈 로드	| 	Low crystal rod	| 
+| 	스미스 로드	| 	Smith rod	| 
+| 	클라비스 로드	| 	Klavis rod	| 
+| 	로우 우든 스태프	| 	Low wooden staff	| 
+| 	로우 오크 스태프	| 	Low oak staff	| 
+| 	스태프	| 	Staff	| 
+| 	쥬 스태프	| 	Jus staff	| 
+| 	우보코 스태프	| 	Uboko staff	| 
+| 	스태그 스태프	| 	Stag staff	| 
+| 	지오매트리 스태프	| 	Geometry staff	| 
+| 	데몬 스태프	| 	Demon staff	| 
+| 	스톰 스태프	| 	Storm staff	| 
+| 	매직 우든 스태프	| 	Magic wooden staff	| 
+| 	멜리나스 스태프	| 	Melinas staff	| 
+| 	마기 스태프	| 	Magi staff	| 
+| 	루다스 스태프	| 	Rudas staff	| 
+| 	살타스 스태프	| 	Saltas staff	| 
+| 	케미니스 스태프	| 	Cheminis staff	| 
+| 	카르스토 스태프	| 	Karsto staff	| 
+| 	엑스펙타 스태프	| 	Expecta staff	| 
+| 	임페르니 스태프	| 	Imperni staff	| 
+| 	웰시 스태프	| 	Wealthy staff	| 
+| 	캔들 스태프	| 	Candle staff	| 
+| 	아우드라	| 	Audra	| 
+| 	선플라워	| 	Sunflower	| 
+| 	말레딕	| 	Maledic	| 
+| 	말레둠	| 	Maledoom	| 
+| 	아르카 스태프	| 	Arka staff	| 
+| 	라가노스 혼	| 	Raganos staff	| 
+| 	우든 스태프	| 	Wooden staff	| 
+| 	헤비 우든 스태프	| 	Heavy wooden staff	| 
+| 	오크 스태프	| 	Oak staff	| 
+| 	헤비 스태프	| 	Heavy staff	| 
+| 	헤비 쥬 스태프	| 	Heavy jus staff	| 
+| 	헤비 우보코 스태프	| 	Heavy uboko staff	| 
+| 	채퍼리션 스태프	| 	Deathweaver staff	| 
+| 	라이트 쥬 스태프	| 	Light jus staff	| 
+| 	로우 데몬 스태프	| 	Low demon staff	| 
+| 	스미스 스태프	| 	Smith rod	| 
+| 	클라비스 스태프	| 	Klavis rod	| 
+| 	조악한 라이트 보우	| 	Crude light bow	| 
+| 	병사의 라이트 보우	| 	Soldier's light bow	| 
+| 	라이트 보우	| 	Light bow	| 
+| 	로우 숏 보우	| 	Low short bow	| 
+| 	로우 롱 보우	| 	Low long bow	| 
+| 	컴포지트 보우	| 	Composite bow	| 
+| 	셀프 보우	| 	Self bow	| 
+| 	로카스 보우	| 	Rokas bow	| 
+| 	고리토스	| 	Goritos	| 
+| 	굴라일	| 	Gulyle	| 
+| 	카만	| 	Karman	| 
+| 	겐다와	| 	Gendawa	| 
+| 	스트롱 보우	| 	Strong bow	| 
+| 	시커	| 	Seeker	| 
+| 	아이언 보우	| 	Iron bow	| 
+| 	호크 보우	| 	Hawk bow	| 
+| 	케미니스 보우	| 	Cheminis bow	| 
+| 	헌팅 보우	| 	Hunting bow	| 
+| 	메이커 보우	| 	Maker bow	| 
+| 	새비지 보우	| 	Savage bow	| 
+| 	스네이크 보우	| 	Snake bow	| 
+| 	임페르니 보우	| 	Imperni bow	| 
+| 	레테나 보우	| 	Retena bow	| 
+| 	와이들링 베인	| 	Widling bane	| 
+| 	이퀄라이저	| 	Equalizer	| 
+| 	하트 시커	| 	Heart seeker	| 
+| 	바이퍼	| 	Viper	| 
+| 	블러드 게인	| 	Blood gand	| 
+| 	템페스트 슈터	| 	Tempest shooter	| 
+| 	하이 숏 보우	| 	High short bow	| 
+| 	헤비 라이트 보우	| 	Heavy light bow	| 
+| 	숏 보우	| 	Short bow	| 
+| 	헤비 숏 보우	| 	Heavy short bow	| 
+| 	롱 보우	| 	Long bow	| 
+| 	헤비 컴포지트 보우	| 	Heavy composite bow	| 
+| 	퓰리 보우	| 	Pully bow	| 
+| 	헤비 셀프 보우	| 	Heavy self bow	| 
+| 	헤비 로카스 보우	| 	Heavy rokas bow	| 
+| 	데스위버 보우	| 	Deathweaver bow	| 
+| 	채퍼리션 보우	| 	Chapparition bow	| 
+| 	라이트 셀프 보우	| 	Light self bow	| 
+| 	로우 카만	| 	Low karman	| 
+| 	스미스 보우	| 	Smith bow	| 
+| 	클라비스 보우	| 	Klavis bow	| 
+| 	로우 라이트 크로스보우	| 	Low light crossbow	| 
+| 	로우 크로스보우	| 	Low crossbow	| 
+| 	도큐	| 	Dokyu	| 
+| 	쿼렐보우	| 	Quarrel bow	| 
+| 	오크 크로스보우	| 	Oak crossbow	| 
+| 	씰 크로스보우	| 	Seal crossbow	| 
+| 	캐타펄트	| 	Catapult	| 
+| 	크래인퀸	| 	Cranequine	| 
+| 	스나이퍼 크로스보우	| 	Sniper crossbow	| 
+| 	헤비 크로스보우	| 	Heavy crossbow	| 
+| 	와이드 크로스보우	| 	Wide crossbow	| 
+| 	그랜드 크로스	| 	Grand crossbow	| 
+| 	케미니스 크로스보우	| 	Cheminis crossbow	| 
+| 	메디나 크로스보우	| 	Medina crossbow	| 
+| 	레지나 크로스보우	| 	Regina crossbow	| 
+| 	어큐러시 크로스보우	| 	Accuracy crossbow	| 
+| 	임페르니 크로스보우	| 	Imperni crossbow	| 
+| 	그레이브 크로스보우	| 	Grave crossbow	| 
+| 	슈팅스타	| 	Shooting star	| 
+| 	카틴 블라스터	| 	Katyne blaster	| 
+| 	그라주스	| 	Grajus	| 
+| 	이스발리티	| 	Isbality	| 
+| 	모르토	| 	Morto	| 
+| 	라이트 크로스보우	| 	Light crossbow	| 
+| 	헤비 라이트 크로스보우	| 	Heavy light crossbow	| 
+| 	크로스보우	| 	Crossbow	| 
+| 	헤비 도큐	| 	Heavy dokyu	| 
+| 	헤비 쿼렐보우	| 	Heavy quarrel bow	| 
+| 	헤비 오크 크로스보우	| 	Heavy oak crossbow	| 
+| 	데스위버 크로스보우	| 	Deathweaver crossbow	| 
+| 	채퍼리션 슈터	| 	Chapparition shooter	| 
+| 	라이트 쿼렐보우	| 	Light quarrel bow	| 
+| 	로우 크래인퀸	| 	Low cranequine	| 
+| 	스미스 크로스보우	| 	Smith crossbow	| 
+| 	클라비스 크로스보우	| 	Klavis crossbow	| 
+| 	조악한 우든 클럽	| 	Crude wooden club	| 
+| 	병사의 우든 클럽	| 	Soldiers wooden club	| 
+| 	우든 클럽	| 	Wooden club	| 
+| 	로우 아이언 클럽	| 	Low iron club	| 
+| 	로우 메이스	| 	Low mace	| 
+| 	모닝스타	| 	Morningstar	| 
+| 	버지건	| 	Buzdygan	| 
+| 	고덴닥	| 	Godendag	| 
+| 	워픽	| 	Warpick	| 
+| 	고르즈	| 	Gurz	| 
+| 	부라와	| 	Bulawa	| 
+| 	마울	| 	Maul	| 
+| 	마이너 해머	| 	Miner hammer	| 
+| 	파이브 해머	| 	Fifth hammer	| 
+| 	스파이크 메이스	| 	Spiked mace	| 
+| 	실드 브레이커	| 	Shield breaker	| 
+| 	스컬 크래셔	| 	Skull crasher	| 
+| 	케미니스 마울	| 	Chemenis maul	| 
+| 	마우로스 클럽	| 	Mauros club	| 
+| 	발타스 모닝스타	| 	Baltas morningstar	| 
+| 	임페르니 메이스	| 	Imperni mace	| 
+| 	선쿠스 마울	| 	Sunkus maul	| 
+| 	홀리 스매셔	| 	Holy smasher	| 
+| 	칼루 해머	| 	Kaloo hammer	| 
+| 	드레이크 테일	| 	Drake tail	| 
+| 	로얄 메이스	| 	Royal mace	| 
+| 	스터너	| 	Stunner	| 
+| 	발리아	| 	Valia	| 
+| 	하이 아이언 클럽	| 	High iron club	| 
+| 	부베 모닝스타	| 	Vubbe morningstar	| 
+| 	헤비 우든 클럽	| 	Heavy wooden club	| 
+| 	아이언 클럽	| 	Iron club	| 
+| 	헤비 아이언 클럽	| 	Heavy iron club	| 
+| 	메이스	| 	Mace	| 
+| 	헤비 모닝스타	| 	Heavy morningstar	| 
+| 	헤비 버지건	| 	Heavy buzdygan	| 
+| 	헤비 고덴닥	| 	Heavy godendag	| 
+| 	데스위버 클럽	| 	Deathweaver club	| 
+| 	채퍼리션 메이스	| 	Chapparition mace	| 
+| 	라이트 버지건	| 	Light buzdygan	| 
+| 	로우 부라와	| 	Low bulawa	| 
+| 	스미스 메이스	| 	Smith mace	| 
+| 	클라비스 메이스	| 	Klavis mace	| 
+| 	숏 스피어	| 	Short spear	| 
+| 	에스폰툰	| 	Dspontoon	| 
+| 	윙드 에스폰툰	| 	Winged espontoon	| 
+| 	스폰툰	| 	Spontoon	| 
+| 	아스타	| 	Hasta	| 
+| 	롱 아스타	| 	Long hasta	| 
+| 	사우로터	| 	Sauroter	| 
+| 	도리	| 	Dori	| 
+| 	아세가이	| 	Assegai	| 
+| 	케미니스 스피어	| 	Cheminis spear	| 
+| 	그랑 스폰톤	| 	Grand spontoon	| 
+| 	제가 스피어	| 	Zega spear	| 
+| 	할 스피어	| 	Harl spear	| 
+| 	체이서	| 	Chaser	| 
+| 	임페르니 스피어	| 	Imperni spear	| 
+| 	페디미안 스피어	| 	Fedimian spear	| 
+| 	실버 스피어	| 	Silver spear	| 
+| 	게라스 스피어	| 	Geras spear	| 
+| 	둠 스피어	| 	Doom spear	| 
+| 	피르나스	| 	Firnas	| 
+| 	아다타그	| 	Adatag	| 
+| 	스팅어	| 	Stinger	| 
+| 	브란디시	| 	Brandish	| 
+| 	헤비 숏 스피어	| 	Heavy short spear	| 
+| 	헤비 에스폰툰	| 	Heavy espontoon	| 
+| 	파이크	| 	Pike	| 
+| 	파르티잔	| 	Partisan	| 
+| 	트라이던트	| 	Trident	| 
+| 	로얄 파르티잔	| 	Royal partisan	| 
+| 	랜스	| 	Lance	| 
+| 	페디미안 파이크	| 	Fedimian pike	| 
+| 	메디나 파이크	| 	Medina pike	| 
+| 	프리 파르티잔	| 	Pri partisan	| 
+| 	케미니스 파이크	| 	Cheminis pike	| 
+| 	앤트라 파르티잔	| 	Entra partisan	| 
+| 	갈린 트라이던트	| 	Galin trident	| 
+| 	임페르니 파이크	| 	Imperin pike	| 
+| 	파인 랜스	| 	Fine lance	| 
+| 	그레이트 파이크	| 	Great pike	| 
+| 	트렉시아	| 	Tracksia	| 
+| 	비테레지나 쏜즈	| 	BiteRegina thorns	| 
+| 	라이데카	| 	Laideka	| 
+| 	플레임 파이크	| 	Flame pike	| 
+| 	트리톤	| 	Triton	| 
+| 	라이트 글로브	| 	Light gloves	| 
+| 	라이트 부츠	| 	Light boots	| 
+| 	라이트 팬츠	| 	Light pants	| 
+| 	라이트 아머	| 	Light armor	| 
+| 	래그 팬츠	| 	Rag pants	| 
+| 	래그 아머	| 	Rag armor	| 
+| 	퀼트 글로브	| 	Guilt gloves	| 
+| 	퀼트 부츠	| 	Guilt boots	| 
+| 	퀼트 팬츠	| 	Guilt pants	| 
+| 	퀼트 아머	| 	Guilt armor	| 
+| 	레더 글로브	| 	Leather gloves	| 
+| 	레더 부츠	| 	Leather boots	| 
+| 	레더 팬츠	| 	Leather pants	| 
+| 	레더 아머	| 	Leather armor	| 
+| 	하드 레더 글로브	| 	Hard leather gloves	| 
+| 	하드 레더 부츠	| 	Hard leather boots	| 
+| 	하드 레더 팬츠	| 	Hard leather pants	| 
+| 	하드 레더 아머	| 	Hard leather armor	| 
+| 	체인 글로브	| 	Chain gloves	| 
+| 	체인 부츠	| 	Chain boots	| 
+| 	체인 팬츠	| 	Chain pants	| 
+| 	체인 메일	| 	Chain mail	| 
+| 	스틸 체인 글로브	| 	Steel chain gloves	| 
+| 	스틸 체인 부츠	| 	Steel chain boots	| 
+| 	스틸 체인 팬츠	| 	Steel chain pants	| 
+| 	스틸 체인 메일	| 	Steel chain mail	| 
+| 	포레스트 팬츠	| 	Forest pants	| 
+| 	포레스트 로브	| 	Forest robe	| 
+| 	포레스트 레더 글로브	| 	Forest leather gloves	| 
+| 	포레스트 레더 부츠	| 	Forest leather boots	| 
+| 	포레스트 레더 팬츠	| 	Forest leather pants	| 
+| 	포레스트 레더 아머	| 	Forest leather armor	| 
+| 	클라이다 건틀릿	| 	Klaida gauntlets	| 
+| 	클라이다 그리브	| 	Klaida greaves	| 
+| 	클라이다 스커트	| 	Klaida skirt	| 
+| 	클라이다 메일	| 	Klaida mail	| 
+| 	그리마 팬츠	| 	Grima pants	| 
+| 	그리마 로브	| 	Grima robe	| 
+| 	베리스 글로브	| 	Veris gloves	| 
+| 	베리스 부츠	| 	Veris boots	| 
+| 	베리스 팬츠	| 	Veris pants	| 
+| 	베리스 튜닉	| 	Veris tunic	| 
+| 	스케일 글로브	| 	Scale gloves	| 
+| 	스케일 부츠	| 	Scale boots	| 
+| 	스케일 레깅스	| 	Scale leggings	| 
+| 	스케일 메일	| 	Scale mail	| 
+| 	하드 베리스 글로브	| 	Hard veris gloves	| 
+| 	하드 베리스 부츠	| 	Hard veris boots	| 
+| 	하드 베리스 팬츠	| 	Hard veris pants	| 
+| 	하드 베리스 튜닉	| 	Hard veris tunic	| 
+| 	헤비 스케일 글로브	| 	Heavy scale gloves	| 
+| 	헤비 스케일 부츠	| 	Heavy scale boots	| 
+| 	헤비 스케일 레깅스	| 	Heavy scale leggings	| 
+| 	헤비 스케일 메일	| 	Heavy scale mail	| 
+| 	리갈 팬츠	| 	Rigal pants	| 
+| 	리갈 로브	| 	Rigal robe	| 
+| 	브리간딘 글로브	| 	Brigandine gloves	| 
+| 	브리간딘 부츠	| 	Brigandine boots	| 
+| 	브리간딘 팬츠	| 	Bigandine pants	| 
+| 	브리간딘 아머	| 	Brigandine armor	| 
+| 	플레이트 건틀릿	| 	Plate gauntlets	| 
+| 	플레이트 그리브	| 	Plate greaves	| 
+| 	플레이트 레깅스	| 	Plate leggings	| 
+| 	플레이트 아머	| 	Plate armor	| 
+| 	포쿠부 아머	| 	Pokubu armor	| 
+| 	카브라 부츠	| 	Kabra boots	| 
+| 	크림슨 레더 아머	| 	Crymson leather armor	| 
+| 	카펜터 글로브	| 	Carpenter gloves	| 
+| 	테넷 체인 팬츠	| 	Tenet chain pants	| 
+| 	테넷 체인 메일	| 	Tenet chain mail	| 
+| 	잘리아 레더 글로브	| 	Zalia leather gloves	| 
+| 	잘리아 레더 부츠	| 	Zalia leather boots	| 
+| 	잘리아 레더 팬츠	| 	Zalia leather pants	| 
+| 	잘리아 레더 아머	| 	Zalia leather armor	| 
+| 	프로바 글로브	| 	Proba gloves	| 
+| 	프로바 로브	| 	Proba robe	| 
+| 	스터디드 글로브	| 	Studded gloves	| 
+| 	스터디드 부츠	| 	Studded boots	| 
+| 	스터디드 팬츠	| 	Studded pants	| 
+| 	스터디드 아머	| 	Studded armor	| 
+| 	인섹트 건틀릿	| 	Insect gauntlets	| 
+| 	인섹트 그리브	| 	Insect greaves	| 
+| 	인섹트 스커트	| 	Insect skirt	| 
+| 	인섹트 메일	| 	Insect mail	| 
+| 	프로타스 부츠	| 	Protas boots	| 
+| 	프로타스 트라우저	| 	Protas trousers	| 
+| 	레드 베리스 글로브	| 	Red veris gloves	| 
+| 	레드 베리스 튜닉	| 	Red veris tunic	| 
+| 	라이트 플레이트 레깅스	| 	Light plate leggings	| 
+| 	라이트 플레이트 아머	| 	Light plate armor	| 
+| 	헤비 그리마 글로브	| 	Heavy grima gloves	| 
+| 	헤비 그리마 부츠	| 	heavy grima boos	| 
+| 	헤비 그리마 로브	| 	Heavy grima robe	| 
+| 	포쿠본 레더 팬츠	| 	Pokubu leather pants	| 
+| 	포쿠본 레더 아머	| 	Pokubu leather armor	| 
+| 	드레이크 레더 글로브	| 	Drake leather gloves	| 
+| 	드레이크 레더 부츠	| 	Drake leather boots	| 
+| 	드레이크 레더 레깅스	| 	Drake leather leggings	| 
+| 	드레이크 레더 튜닉	| 	Drake leather tunic	| 
+| 	실버 플레이트 건틀릿	| 	Silver plate gauntlets	| 
+| 	실버 플레이트 그리브	| 	Silver plate greaves	| 
+| 	실버 플레이트 레깅스	| 	Silver plate leggings	| 
+| 	실버 플레이트 아머	| 	Silver plate armor	| 
+| 	부베 투사 건틀릿	| 	Vubbe warrior gauntlets	| 
+| 	실드 크래셔	| 	Shield crasher	| 
+| 	바인 글로브	| 	Vine gloves	| 
+| 	바인 부츠	| 	Vine boots	| 
+| 	바인 팬츠	| 	Vine pants	| 
+| 	바인 로브	| 	Vine robe	| 
+| 	세인트 로브	| 	Saint robe	| 
+| 	소울 체이서 글로브	| 	Soul chaser gloves	| 
+| 	소울 체이서 부츠	| 	Soul chaser boots	| 
+| 	소울 체이서 팬츠	| 	Soul chaser pants	| 
+| 	소울 체이서 아머	| 	Soul chaser armor	| 
+| 	본 건틀릿	| 	Bone gauntlets	| 
+| 	본 그리브	| 	Bone greaves	| 
+| 	본 스커트	| 	Bone skirt	| 
+| 	본 아머	| 	Bone armor	| 
+| 	쉐이드 핸즈	| 	Shade hands	| 
+| 	쉐이드 러너	| 	Shade runner	| 
+| 	쉐이드 스커트	| 	Shade skirt	| 
+| 	쉐이드 댄서	| 	Shade dancer	| 
+| 	윈드 러너	| 	Wind runner	| 
+| 	자카리엘 하트	| 	Zachariel's heart	| 
+| 	히드라 트라우저	| 	Hydra trousers	| 
+| 	밴시 베일	| 	Banshee veil	| 
+| 	와일드 레더 글로브	| 	Wild leather gloves	| 
+| 	카프리아 글로브	| 	Capria gloves	| 
+| 	추종자의 레더 아머	| 	Leather armor of follower	| 
+| 	머미가스트 메일	| 	Mummyghast mail	| 
+| 	베조 부츠	| 	Vejo boots	| 
+| 	헤비 퀼트 팬츠	| 	Heavy quilt pants	| 
+| 	헤비 퀼트 아머	| 	Heavy quilt armor	| 
+| 	부베 팬츠	| 	Vubbe pants	| 
+| 	부베 아머	| 	Vubbe amor	| 
+| 	판토 팬츠	| 	Panto pants	| 
+| 	판토 아머	| 	Panto armor	| 
+| 	미엔 부츠	| 	Mien boots	| 
+| 	어콜라이트 글로브	| 	Acolytes gloves	| 
+| 	어콜라이트 부츠	| 	Acolytes boots	| 
+| 	어콜라이트 팬츠	| 	Acolytes pants	| 
+| 	어콜라이트 로브	| 	Acolytes robe	| 
+| 	마크 글로브	| 	Mark gloves	| 
+| 	마크 부츠	| 	Mark boots	| 
+| 	마크 팬츠	| 	Mark pants	| 
+| 	마크 튜닉	| 	Mark tunic	| 
+| 	아콘 핸즈	| 	Archon hands	| 
+| 	로카스 레더 아머	| 	Rokas leather armor	| 
+| 	로카스 메일	| 	Rokas mail	| 
+| 	로카스 로브	| 	Rokas robe	| 
+| 	라바인피드 부츠	| 	Ravinepede boots	| 
+| 	네펜더스 글로브	| 	Nepenthes gloves	| 
+| 	쉬나임 그리브	| 	Shnayim greaves	| 
+| 	카프리선 글로브	| 	Cafrisun gloves	| 
+| 	카프리선 부츠	| 	Cafrisun boots	| 
+| 	카프리선 팬츠	| 	Cafrisun pants	| 
+| 	카프리선 아머	| 	Cafrisun armor	| 
+| 	우든 실드	| 	Wooden shield	| 
+| 	조악한 우든 버클러	| 	Crude wooden buckler	| 
+| 	우든 버클러	| 	Wooden buckler	| 
+| 	조악한 우든 카이트 실드	| 	Crude wooden kite shield	| 
+| 	우든 카이트 실드	| 	Wooden kite shield	| 
+| 	카이트 실드	| 	Kite shield	| 
+| 	라운드 실드	| 	Round shield	| 
+| 	스틸 카이트 실드	| 	Steel kite shield	| 
+| 	스틸 버클러	| 	Steel buckler	| 
+| 	머시너리 실드	| 	Mercenary shield	| 
+| 	블랙 우든 실드	| 	Black wooden shield	| 
+| 	오크 실드	| 	Oak shield	| 
+| 	새비지 실드	| 	Savage shield	| 
+| 	잘리아 카이트 실드	| 	Zalia kite shield	| 
+| 	헤비 카이트 실드	| 	Heavy kite shield	| 
+| 	비드 실드	| 	Bead shield	| 
+| 	서클 가드	| 	Circle guard	| 
+| 	루다스 실드	| 	Rudas shield	| 
+| 	월 가드	| 	Wall guard	| 
+| 	포트리스	| 	Fortrees	| 
+| 	비틀백	| 	Beetleback	| 
+| 	세이지 월	| 	Sage wall	| 
+| 	아이아스	| 	Aias	| 
+| 	미노타우르스 실드	| 	Minotaurs shield	| 
+| 	나이프	| 	Knife	| 
+| 	더크대거	| 	Dirk dagger	| 
+| 	망고슈	| 	Maingauche	| 
+| 	부베 탈리스만	| 	Vubbe talisman	| 
+| 	츄파카브라 네클리스	| 	Chupacabra necklace	| 
+| 	마이트 네클리스	| 	Might necklace	| 
+| 	덱스 네클리스	| 	Dex necklace	| 
+| 	헬스 네클리스	| 	Health necklace	| 
+| 	인텔 네클리스	| 	Intel necklace	| 
+| 	마인드 네클리스	| 	Mind necklace	| 
+| 	마이트 페디미안 체인	| 	Might fedimian chain	| 
+| 	덱스 페디미안 체인	| 	Dex fedimian chain	| 
+| 	헬스 페디미안 체인	| 	Health fedimian chain	| 
+| 	인텔 페디미안 체인	| 	Intel fedimian chain	| 
+| 	마인드 페디미안 체인	| 	Mind fedimian chain	| 
+| 	스트링 네클리스	| 	String necklace	| 
+| 	판토 탈리스만	| 	Panto talisman	| 
+| 	파이라이트 팬던트	| 	Pyrite pendant	| 
+| 	크리오라이트 팬던트	| 	Cryorite pendant	| 
+| 	매직 탈리스만	| 	Magic talisman	| 
+| 	스트랭스 팬던트	| 	Strength pendant	| 
+| 	파이루마 체인	| 	Pyruma chain	| 
+| 	아이스마 체인	| 	Icema chain	| 
+| 	포이즈마 체인	| 	Poisonma chain	| 
+| 	라이트나 체인	| 	Lightna chain	| 
+| 	헬스 스톤	| 	Health stone	| 
+| 	워리어 팬던트	| 	Warrior pendant	| 
+| 	퀀커러	| 	Conqueror	| 
+| 	페타미온	| 	Petamion	| 
+| 	일렉투스	| 	Illektus	| 
+| 	가디언	| 	Guadian	| 
+| 	막스 페타미온	| 	Max petamion	| 
+| 	애니무스	| 	Animus	| 
+| 	사이클롭스 아이	| 	Cyclops eye	| 
+| 	본 네클리스	| 	Bone necklace	| 
+| 	노비스 네클리스	| 	Novice necklace	| 
+| 	사피에 네클리스	| 	Saphie necklace	| 
+| 	카너버 네클리스	| 	Carnivore necklace	| 
+| 	유코푸스 네클리스	| 	Jukopus necklace	| 
+| 	레더 뱅글	| 	Leather bangle	| 
+| 	헬스 뱅글	| 	Health bangle	| 
+| 	마기 뱅글	| 	Magi bangle	| 
+| 	어큐러시 뱅글	| 	Accuracy bangle	| 
+| 	라이트 뱅글	| 	Light bangle	| 
+| 	홈 파인 뱅글	| 	Fluted bangle	| 
+| 	아이언 뱅글	| 	Iron bangle	| 
+| 	헬스 헤비 뱅글	| 	Health heavy bangle	| 
+| 	마기 헤비 뱅글	| 	Magi heavy bangle	| 
+| 	어큐러시 헤비 뱅글	| 	Accuracy heavy bangle	| 
+| 	라이트 헤비 뱅글	| 	Light heavy bangle	| 
+| 	크리스탈 뱅글	| 	Crystal bangle	| 
+| 	샤인 브레이슬릿	| 	Shine bracelet	| 
+| 	배틀 브레이슬릿	| 	Battle bracelet	| 
+| 	포이즌 뱅글	| 	Poison bangle	| 
+| 	플랜츠 브레이슬릿	| 	Plants bracelet	| 
+| 	컨트롤 뱅글	| 	Conrol bangle	| 
+| 	헌터 뱅글	| 	Hunter bangle	| 
+| 	브레이서 오브 아처	| 	Bracer of archer	| 
+| 	위저드 브레이슬릿	| 	Wizard bracelet	| 
+| 	래피드 뱅글	| 	Rapid bangle	| 
+| 	글래스 브레이슬릿	| 	Glass bracelet	| 
+| 	글래디에이터 밴드	| 	Gladiator band	| 
+| 	브레이슬릿 오브 린네	| 	Bracelet of linne	| 
+| 	포라	| 	Pora	| 
+| 	포레	| 	Pore	| 
+| 	시셀 브레이슬릿	| 	Cicel bracelet	| 
+| 	라이트 아이언 뱅글	| 	Light iron bangle	| 
+| 	머레지나 뱅글	| 	Merregina bangle	| 
+| 	베아카라스 뱅글	| 	Bearkaras bangle	| 
+| 	자카리엘 뱅글	| 	Zachariel bangle	| 
+| 	노비스 뱅글	| 	Novice bangle	| 
+| 	크리오라이트	| 	Cryorite	| 
+| 	파이로스톤	| 	Pyrostone	| 
+| 	크리오스톤	| 	Cryostone	| 
+| 	파이라늄	| 	Pyranium	| 
+| 	크리오늄	| 	Cryonium	| 
+| 	보코르	| 	Bokor	| 
+| 	드루이드	| 	Druid	| 
+| 	사두	| 	Sadu	| 
+| 	딥디르비	| 	Dievdirbys	| 
+| 	오라클	| 	Oracle	| 
+| 	몽크	| 	Monk	| 
+| 	파드너	| 	Pardoner	| 
+| 	팔라딘	| 	Paladin	| 
