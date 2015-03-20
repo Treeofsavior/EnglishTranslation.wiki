@@ -14,7 +14,7 @@ We are preparing a forum where you can discuss translations with others but in t
 
 * **DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
 
-* The tag '{nl}' starts the translations on a new line. If the translations are too long, you may use {nl} to change lines where necessary.
+* The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
 
 
 
