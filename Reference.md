@@ -1305,11 +1305,3 @@ Testing in progress..
 | 	크리오스톤	| 	Cryostone	| 
 | 	파이라늄	| 	Pyranium	| 
 | 	크리오늄	| 	Cryonium	| 
-| 	보코르	| 	Bokor	| 
-| 	드루이드	| 	Druid	| 
-| 	사두	| 	Sadu	| 
-| 	딥디르비	| 	Dievdirbys	| 
-| 	오라클	| 	Oracle	| 
-| 	몽크	| 	Monk	| 
-| 	파드너	| 	Pardoner	| 
-| 	팔라딘	| 	Paladin	| 
