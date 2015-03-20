@@ -2337,3 +2337,17 @@ Testing in progress..
 | 	실버 팽	| 	Silver fang	| 
 | 	티타늄 클로	| 	Titanium claw	| 
 | 	헤비 티타늄 클로	| 	Heavy titanium claw	| 
+
+##Companion
+| 	Korean	| 	English	| 
+| 	--------	| 	--------	| 
+| 	컴패니언 코트	| 	Companion	| 
+| 	컴패니언 퀼트 코트	| 	Companion quilt coat	| 
+| 	컴패니언 헤비 퀼트 코트	| 	Companion heavy quilt coat	| 
+| 	컴패니언 레더 아머	| 	Companion leather armor	| 
+| 	컴패니언 헤비 레더 아머	| 	Companion heavy leather armor	| 
+| 	컴패니언 체인 메일	| 	Companion chain mail	| 
+| 	컴패니언 스틸 체인 메일	| 	Companion stell chain mail	| 
+| 	컴패니언 스케일 메일	| 	Companion scale mail	| 
+| 	컴패니언 헤비 스케일 메일	| 	Companion heavy scale mail	| 
+| 	컴패니언 플레이트 아머	| 	Companion plate armor	| 
