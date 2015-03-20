@@ -10,4 +10,4 @@ We are preparing a forum where you can discuss translations with others but in t
 
 ### Reminders : 
 
-When you edit multiple lines, please send your pull requests for the multiple lines at once rather sending separate pull requests for each line that you edit.
+When you edit multiple lines, please send your pull requests for multiple lines at once rather sending separate pull requests for each line that you edit.
