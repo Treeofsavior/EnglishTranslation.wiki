@@ -208,7 +208,7 @@ Testing in progress..
 | 	그리나스 구릉지	| 	Gryans Hills	| 
 
 
-##Monster
+##Monsters
 
 | 	Korean	| 	English	| 
 | 	--------	| 	--------	| 
