@@ -16,7 +16,7 @@ We are preparing a forum where you can discuss translations with others but in t
 
 * The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
 
-* For translations that refer to names (Classes, items, monsters, etc), please treat them as proper nouns and use upper case for the first letter of each word. 
+* For translations that refer to names (classes, items, monsters, etc), please treat them as proper nouns and use uppercase for the first letter of each word. 
   * example: Highlander costume -> Highlander Costume, Low wooden staff -> Low Wooden Staff
 
  
