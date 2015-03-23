@@ -10,7 +10,7 @@ For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/En
 
 ### Reminders : 
 
-* **DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
+* **PLEASE DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
 
 * The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
 
