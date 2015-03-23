@@ -7,7 +7,7 @@
     * [Item](2.4. Item)
     * [Recipe](2.5. Recipe)
     * [Costume](2.6. Costume)
-    * [Companion Item](2.6. Costume)
+    * [Companion Item](2.6. Companion Item)
 
 
  
