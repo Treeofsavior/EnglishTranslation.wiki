@@ -10,8 +10,6 @@ For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/En
 
 ### Reminders : 
 
-* When you edit multiple lines, please send your pull requests for multiple lines at once rather sending separate pull requests for each line that you edit.
-
 * **DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
 
 * The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
