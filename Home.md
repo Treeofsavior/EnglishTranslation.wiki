@@ -2,7 +2,7 @@
 
 Here's a quick guide on [**How to Contribute**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
 
-Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wiki/Reference) for the terms used in TOS.
+Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) for the terms used in TOS.
 
 For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
 
