@@ -16,7 +16,7 @@ For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/En
 
 * For translations that refer to names (classes, items, monsters, etc) :
   * Please treat them as proper nouns and use uppercase for the first letter of each word. 
-    (example: Highlander costume -> Highlander Costume, Low wooden staff -> Low Wooden Staff)
+    (example: Highlander costume -> Highlander Costume)
   * As much as possible, please keep the names short to fit in UI.
   * You may use [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) to suggest changes for names in the reference.
 
