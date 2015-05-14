@@ -1,6 +1,6 @@
 ##Interested in contributing to TOS translations? 
 
-Here's a quick guide on [**How to Contribute**](https://github.com/Treeofsavior/EnglishTranslation/wiki/How-to-Contribute).
+Here's a quick guide on [**How to Contribute**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
 
 Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wiki/Reference) for the terms used in TOS.
 
