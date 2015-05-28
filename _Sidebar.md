@@ -9,6 +9,7 @@
     * [Costume](2.6. Costume)
     * [Companion Item](2.7. Companion Item)
     * [Names](2.8. Names)
+    * [Boss Monsters](2.9. Boss Monsters)
 
 
  
