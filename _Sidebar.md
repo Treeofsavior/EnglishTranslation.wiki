@@ -1,8 +1,8 @@
 ##[[Home]]
   * [How to Contribute](1. How to Contribute)
   * [Reference](2. Reference)
-    * [Class](2. Reference###Class)
-    * [Map](2. Reference###Map)
+    * [Class](2.1. Class)
+    * [Map](2.2. Map)
     * [Equipment](2.3. Equipment)
     * [Item](2.4. Item)
     * [Recipe](2.5. Recipe)
