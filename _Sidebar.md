@@ -2,7 +2,7 @@
   * [How to Contribute](1. How to Contribute)
   * [Reference](2. Reference)
     * [Class](2. Reference###Class)
-    * [Map](###Map)
+    * [Map](2. Reference###Map)
     * [Equipment](2.3. Equipment)
     * [Item](2.4. Item)
     * [Recipe](2.5. Recipe)
