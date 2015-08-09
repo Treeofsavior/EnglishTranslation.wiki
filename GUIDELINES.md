@@ -19,6 +19,8 @@ Definitely explain your edit if you're doing a mass search and replace.
 
 6. Any new important Keywords, or changes to Keywords, must be immediately reported and explained for addition to the translation glossary.
 
+7. Add an "x" Mark in front of line code For Edited / Reviewed so others would not repeat the same lines.
+
 7. Many helpful discussions take place in the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) section.<br>
 We suggest that you browse or search the Issues when you encounter any problem. 
 
