@@ -2,26 +2,31 @@
 We have certain guidelines set by the Github community. <br><br>
 **Please read and follow these guidelines when sending your pull requests.**<br><br>
 
-
 1. Please use the latest files when you edit. 
 
 2. Edit/review lines in groups. <br>
-Limit your range to chunks of 50, 100(max) lines.<br>
+Limit your range to 150(max) lines per Pull Request.<br>
 
-3. Please send separate pull requests for each file. 
+3. Let us know before you do any mass replace. <br>
+(You can open an [**Issue**](https://github.com/Treeofsavior/EnglishTranslation/issues) for it)
 
-4. Indicate the lines you reviewed in the pull request title.
+4. Please send separate Pull Requests for EACH file. 
 
-5. Always write a summary. <br>
-Write down the section you reviewed in the commit summary.<br>
-Explain the type of edit performed.<br>
-Definitely explain your edit if you're doing a mass search and replace.
+5. In your Pull Requests :<br>
+-Please indicate the lines you reviewed in the pull request title.<br>
+-Indicate if you are unsure and need your PR to be reviewed by others before merge.<br>
+-Explain the type of edit performed. <br>
 
 6. Any new important Keywords, or changes to Keywords, must be immediately reported and explained for addition to the translation glossary.
 
-7. Add an "x" Mark in front of line code For Edited / Reviewed so others would not repeat the same lines.
+7. Add an "$" Mark in front of the translation For Edited / Reviewed so others would not repeat the same lines.
 
-7. Many helpful discussions take place in the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) section.<br>
-We suggest that you browse or search the Issues when you encounter any problem. 
+8. We also recommend that you take a look at these Issues for more detailed Edit / Writing guides. <br> 
+[Issue #1] (https://github.com/Treeofsavior/EnglishTranslation/issues/857) <br> 
+[Issue #2] (https://github.com/Treeofsavior/EnglishTranslation/issues/860) <br>
 
-<br><br><br><br><br> 
+8. Additional questions can be asked by opening an [**Issue**](https://github.com/Treeofsavior/EnglishTranslation/issues), 
+<br>or in the ToS Korean to English discord channel that can be found here: https://discord.gg/0RoYSiES4f4zwAk8 <br>We suggest that you browse or search the Issues when you encounter any problem.
+<br>When in doubt, always ask a question.
+
+<br><br><br><br> 
