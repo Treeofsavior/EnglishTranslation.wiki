@@ -6,6 +6,8 @@ Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wik
 
 In the meantime, please use the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
 
+Active discussions also take place in the [Tree of Savior English Translation Discord](https://discord.gg/0RoYSiES4f4zwAk8) so check it out as well.
+
 Be sure to check the guidelines 
 
 
