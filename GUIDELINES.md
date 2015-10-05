@@ -5,7 +5,7 @@ We have certain guidelines set by the Github community. <br><br>
 1. Please use the latest files when you edit. 
 
 2. Edit/review lines in groups. <br>
-Limit your range to 150(max) lines per Pull Request.<br>]
+Limit your range to 150(max) lines per Pull Request.<br>
 
 3. We have decided to stray away from using machine translations as much as possible. 
 Please DO NOT send us pull requests straight out from using machine translations.
